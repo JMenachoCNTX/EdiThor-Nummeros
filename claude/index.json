@@ -2,6 +2,30 @@
  "actualizado": "2026-11-30",
  "disenos": [
   {
+   "id": "c-decl-ultimo-dia-50-b-claro",
+   "name": "Declaraciones · Último día a Bs 50 · opción B calendario (claro)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1920,
+   "nota": "Con hoja de calendario: cambia el mes y el día cada vez que la uses.",
+   "fecha": "2026-11-30",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-decl-ultimo-dia-50-b-claro.jpg",
+   "file": "claude/disenos/c-decl-ultimo-dia-50-b-claro.json"
+  },
+  {
+   "id": "c-decl-ultimo-dia-50-b-oscuro",
+   "name": "Declaraciones · Último día a Bs 50 · opción B calendario (oscuro)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1920,
+   "nota": "Con hoja de calendario: cambia el mes y el día cada vez que la uses.",
+   "fecha": "2026-11-30",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-decl-ultimo-dia-50-b-oscuro.jpg",
+   "file": "claude/disenos/c-decl-ultimo-dia-50-b-oscuro.json"
+  },
+  {
    "id": "c-decl-ultimo-dia-50-claro",
    "name": "Declaraciones · Hoy último día a Bs 50 (claro)",
    "brand": "contax",
