@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-02",
  "disenos": [
+  {
+   "id": "c-baja-dic-declaracion-claro",
+   "name": "Baja de servicios · Diciembre (declaración de noviembre) · Revisa tu correo (claro)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1920,
+   "nota": "Para quienes no pagaron la suscripción de diciembre (declaración de noviembre). Se les notificó por correo.",
+   "fecha": "2026-12-02",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-baja-dic-declaracion-claro.jpg",
+   "file": "claude/disenos/c-baja-dic-declaracion-claro.json"
+  },
+  {
+   "id": "c-baja-dic-declaracion-oscuro",
+   "name": "Baja de servicios · Diciembre (declaración de noviembre) · Revisa tu correo (oscuro)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1920,
+   "nota": "Para quienes no pagaron la suscripción de diciembre (declaración de noviembre). Se les notificó por correo.",
+   "fecha": "2026-12-02",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-baja-dic-declaracion-oscuro.jpg",
+   "file": "claude/disenos/c-baja-dic-declaracion-oscuro.json"
+  },
+  {
+   "id": "c-baja-dic-facturacion-claro",
+   "name": "Baja de facturación · Diciembre · Revisa tu correo (claro)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1920,
+   "nota": "Para quienes no renovaron la suscripción de facturación de diciembre. Se les notificó por correo.",
+   "fecha": "2026-12-02",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-baja-dic-facturacion-claro.jpg",
+   "file": "claude/disenos/c-baja-dic-facturacion-claro.json"
+  },
+  {
+   "id": "c-baja-dic-facturacion-oscuro",
+   "name": "Baja de facturación · Diciembre · Revisa tu correo (oscuro)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1920,
+   "nota": "Para quienes no renovaron la suscripción de facturación de diciembre. Se les notificó por correo.",
+   "fecha": "2026-12-02",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-baja-dic-facturacion-oscuro.jpg",
+   "file": "claude/disenos/c-baja-dic-facturacion-oscuro.json"
+  },
   {
    "id": "c-decl-ultimo-dia-50-b-claro",
    "name": "Declaraciones · Último día a Bs 50 · opción B calendario (claro)",
