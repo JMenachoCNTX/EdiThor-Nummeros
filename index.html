@@ -9,6 +9,18 @@
 <link rel="apple-touch-icon" href="marca/icono-app-principal-180.png">
 <meta name="theme-color" content="#235347">
 <script src="firebase-config.js"></script>
+<!-- Vista previa al compartir el enlace (WhatsApp, Facebook, Telegram) -->
+<meta name="description" content="El editor de diseños de NUMMEROS y CONTAX: estados, publicaciones, impresos y mockups con las marcas ya cargadas.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NUMMEROS by CONTAX">
+<meta property="og:locale" content="es_BO">
+<meta property="og:title" content="EdiThor · NUMMEROS by CONTAX">
+<meta property="og:description" content="El editor de diseños de NUMMEROS y CONTAX: estados, publicaciones, impresos y mockups con las marcas ya cargadas.">
+<meta property="og:url" content="https://edithornummeros.contaxbolivia.com/">
+<meta property="og:image" content="https://edithornummeros.contaxbolivia.com/og/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <!-- PAGINA -->
@@ -751,7 +763,7 @@ const CGRA=[["Ilustraciones",["ilu-chat-recepcion","Chat de recepción"],["ilu-d
 const CFOT=[["retrato","Retrato"],["completo","Cuerpo completo"],["brazos","Brazos cruzados"],["perfil","De perfil"],["sofa","En el sofá"],["sillon","En el sillón"],["casco","Detalle del casco"],["celular","Con el celular"],["ventana","Café en la ventana"],["ventana2","Café en la ventana (2)"],["auto","En el auto"],["escritorio","En el escritorio"],["hamaca2","En la hamaca"],["piso","Con la tablet"],["listo","Todo listo"],["reloj","Siempre a tiempo"],["caminando","Caminando"],["puf","En el puf"],["escalones","Pausa con café"],["colgante","Silla colgante"],["taburete","En el taburete"]];
 function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
 
-const APP_VER=57;
+const APP_VER=58;
 /* las imágenes de la marca llevan ?v=versión: así, al actualizar EdiThor, el navegador baja las fotos nuevas en vez de usar las viejas guardadas */
 const bust=s=>{s=String(s||"");if(!s||/^(data:|blob:|https?:|fb:|idb:)/.test(s)||s.includes("?"))return s;return s+"?v="+APP_VER};
 const BR={
