@@ -2,6 +2,18 @@
  "actualizado": "2026-12-24",
  "disenos": [
   {
+   "id": "c-navidad-2026-nummeros",
+   "name": "Navidad 2026 · Tarjeta NUMMEROS",
+   "brand": "nummeros",
+   "w": 1080,
+   "h": 1350,
+   "nota": "Tarjeta de felicitación para enviar por WhatsApp a los clientes de NUMMEROS. Los textos se pueden editar.",
+   "fecha": "2026-12-24",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-navidad-2026-nummeros.jpg",
+   "file": "claude/disenos/c-navidad-2026-nummeros.json"
+  },
+  {
    "id": "c-navidad-2026",
    "name": "Navidad 2026 · Tarjeta para clientes",
    "brand": "contax",
