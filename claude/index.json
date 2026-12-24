@@ -2,6 +2,54 @@
  "actualizado": "2026-12-24",
  "disenos": [
   {
+   "id": "c-navidad-2026-b",
+   "name": "Navidad 2026 · CONTAX opción 2 (Contador Virtual)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1350,
+   "nota": "Tarjeta de felicitación para enviar por WhatsApp a los clientes. Los textos se pueden editar.",
+   "fecha": "2026-12-24",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-navidad-2026-b.jpg",
+   "file": "claude/disenos/c-navidad-2026-b.json"
+  },
+  {
+   "id": "c-navidad-2026-c",
+   "name": "Navidad 2026 · CONTAX opción 3 (copo de nieve)",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1350,
+   "nota": "Tarjeta de felicitación para enviar por WhatsApp a los clientes. Los textos se pueden editar.",
+   "fecha": "2026-12-24",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-navidad-2026-c.jpg",
+   "file": "claude/disenos/c-navidad-2026-c.json"
+  },
+  {
+   "id": "c-navidad-2026-nummeros-b",
+   "name": "Navidad 2026 · NUMMEROS opción 2 (Arquímedes)",
+   "brand": "nummeros",
+   "w": 1080,
+   "h": 1350,
+   "nota": "Tarjeta de felicitación para enviar por WhatsApp a los clientes. Los textos se pueden editar.",
+   "fecha": "2026-12-24",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-navidad-2026-nummeros-b.jpg",
+   "file": "claude/disenos/c-navidad-2026-nummeros-b.json"
+  },
+  {
+   "id": "c-navidad-2026-nummeros-c",
+   "name": "Navidad 2026 · NUMMEROS opción 3 (cierre del año)",
+   "brand": "nummeros",
+   "w": 1080,
+   "h": 1350,
+   "nota": "Tarjeta de felicitación para enviar por WhatsApp a los clientes. Los textos se pueden editar.",
+   "fecha": "2026-12-24",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-navidad-2026-nummeros-c.jpg",
+   "file": "claude/disenos/c-navidad-2026-nummeros-c.json"
+  },
+  {
    "id": "c-navidad-2026-nummeros",
    "name": "Navidad 2026 · Tarjeta NUMMEROS",
    "brand": "nummeros",
