@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-24",
  "disenos": [
+  {
+   "id": "c-navidad-2026",
+   "name": "Navidad 2026 · Tarjeta para clientes",
+   "brand": "contax",
+   "w": 1080,
+   "h": 1350,
+   "nota": "Tarjeta de felicitación para enviar por WhatsApp a los clientes. Los textos se pueden editar.",
+   "fecha": "2026-12-24",
+   "sec": "whatsapp/estados",
+   "thumb": "claude/disenos/c-navidad-2026.jpg",
+   "file": "claude/disenos/c-navidad-2026.json"
+  },
   {
    "id": "c-portada-pasarela",
    "name": "Portada para enlaces · Pasarela de pagos",
