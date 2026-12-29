@@ -762,7 +762,7 @@ const CGRA=[["Ilustraciones",["ilu-chat-recepcion","Chat de recepción"],["ilu-d
 const CFOT=[["retrato","Retrato"],["completo","Cuerpo completo"],["brazos","Brazos cruzados"],["perfil","De perfil"],["sofa","En el sofá"],["sillon","En el sillón"],["casco","Detalle del casco"],["celular","Con el celular"],["ventana","Café en la ventana"],["ventana2","Café en la ventana (2)"],["auto","En el auto"],["escritorio","En el escritorio"],["hamaca2","En la hamaca"],["piso","Con la tablet"],["listo","Todo listo"],["reloj","Siempre a tiempo"],["caminando","Caminando"],["puf","En el puf"],["escalones","Pausa con café"],["colgante","Silla colgante"],["taburete","En el taburete"]];
 function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
 
-const APP_VER=64;
+const APP_VER=65;
 /* las imágenes de la marca llevan ?v=versión: así, al actualizar EdiThor, el navegador baja las fotos nuevas en vez de usar las viejas guardadas */
 const bust=s=>{s=String(s||"");if(!s||/^(data:|blob:|https?:|fb:|idb:)/.test(s)||s.includes("?"))return s;return s+"?v="+APP_VER};
 const BR={
@@ -1147,6 +1147,33 @@ async function avisoTpl(st,c){const S0=BR.contax.st[st],F=BR.contax,dark=st==="o
   const by=Math.max(H-330,y+24),btn=T({name:"Botón",x:m,y:by,w:300,txt:"Escríbanos · 690-21969",font:F.d,weight:F.kw,size:34,color:S0.on,bg:S0.acc,px:38,py:22,rad:F.rad,autoW:true,lh:1.1});
   const web=T({name:"Web",x:m,y:by+120,w:W-m*2,txt:"contaxbolivia.com",font:F.b,size:28,color:S0.muted});
   Ls.push(btn,web);d.layers.push(...Ls);return d}
+/* calendario del mes: todas las fechas de recepción y cobro en una sola pieza (sin mes ni año) */
+async function calMesTpl(st,W,H){const S0=BR.contax.st[st],F=BR.contax,dark=st==="oscuro",m=80,post=H<1500,d=newDoc(W,H,S0.bg,"contax","Calendario del mes");
+  const bdg=dark?"#FFFFFF":"#152644",bdgInk=dark?"#011230":"#FFFFFF",bdgSub=dark?"#536369":"#A9B6BA",tx=o=>T(Object.assign({font:F.d,color:S0.ink},o));
+  const Ls=[isoArt(W-560,H-(post?760:1000),post?860:1120,S0)];
+  const lg=await logo("contax","horizontal",S0.logo,m,post?70:220,post?260:300);Ls.push(lg);
+  let y=lg.y+lg.h+(post?40:64);
+  const k=tx({name:"Etiqueta",x:m,y,w:W-m*2,txt:"Calendario de cada mes",weight:F.kw,size:post?26:32,color:S0.acc,upper:true,ls:F.kls,lh:1.2});layoutText(k);y+=k.h+(post?12:18);
+  const t=tx({name:"Título",x:m,y,w:W-m*2,txt:"Fechas importantes para sus declaraciones",weight:F.dw,size:post?54:70,lh:1.06});layoutText(t);y+=t.h+(post?30:54);Ls.push(k,t);
+  const rows=[["25","al 30","Recepción anticipada","Envíe su información y pague menos.","Bs 50"],
+    ["Último","día · 00:00","Renovación de suscripciones","El sistema corta el servicio. Facturación Bs 20 · Declaraciones Bs 30 sin movimiento o Bs 60 con movimiento.",""],
+    ["1","al 5","Recepción extendida","Todavía recibimos su información.","Bs 60"],
+    ["05","cierre","Fin de recepción","Después del 05 ya no recibimos solicitudes de declaración.",""],
+    ["09","RCV","Último día del RCV","Pasado el 09, el SIN cobra multa.","100 UFV"]];
+  const bw=post?150:178,rh=post?150:196,gap=post?14:24;
+  Ls.push(R({name:"Línea del calendario",x:m+bw/2-2,y:y+rh/2,w:4,h:(rh+gap)*(rows.length-1),fill:S0.line,rad:2,stroke:null,sw:0}));
+  for(const [n1,n2,ti,de,pr] of rows){const big=n1.length>2;
+    Ls.push(R({name:"Fecha · fondo",x:m,y,w:bw,h:rh,fill:bdg,rad:post?24:30,stroke:null,sw:0}));
+    const a=tx({name:"Fecha",x:m,y:0,w:bw,txt:n1,weight:700,size:big?(post?32:38):(post?62:78),color:bdgInk,align:"center",lh:1}),b=tx({name:"Fecha · detalle",x:m,y:0,w:bw,txt:n2,font:F.b,size:post?20:25,color:bdgSub,align:"center",lh:1.1});
+    stack([a,b],[post?6:10]);const ih=b.y+b.h-a.y,o=Math.round(y+(rh-ih)/2-a.y);a.y+=o;b.y+=o;Ls.push(a,b);
+    const cx=m+bw+(post?26:34),cw=W-m-cx-(pr?(post?170:200):0);
+    const h1=tx({name:"Paso · título",x:cx,y:0,w:cw,txt:ti,weight:F.dw,size:post?30:38,lh:1.1}),h2=tx({name:"Paso · detalle",x:cx,y:0,w:cw,txt:de,font:F.b,size:post?21:26,color:S0.muted,lh:1.32});
+    stack([h1,h2],[post?6:10]);const th=h2.y+h2.h-h1.y,o2=Math.round(y+(rh-th)/2-h1.y);h1.y+=o2;h2.y+=o2;Ls.push(h1,h2);
+    if(pr){const v=tx({name:"Precio",x:W-m-(post?160:190),y:0,w:post?160:190,txt:pr,weight:700,size:post?34:44,color:S0.acc,align:"right",lh:1});layoutText(v);v.y=Math.round(y+(rh-v.h)/2);Ls.push(v)}
+    y+=rh+gap}
+  const by=Math.max(H-(post?150:330),y+20),btn=T({name:"Botón",x:m,y:by,w:300,txt:"Escríbanos · 690-21969",font:F.d,weight:F.kw,size:post?28:34,color:S0.on,bg:S0.acc,px:post?30:38,py:post?16:22,rad:F.rad,autoW:true,lh:1.1});
+  const web=T({name:"Web",x:W-m-400,y:by+(post?14:20),w:400,txt:"contaxbolivia.com",font:F.b,size:post?24:28,color:S0.muted,align:"right"});
+  Ls.push(btn,web);d.layers.push(...Ls);return d}
 const AVISOS=[
  {id:"c-av-anticipada",name:"Recepción anticipada",kicker:"Recepción anticipada",date:"25 al 30",dateSize:170,title:"Envíe su información antes y pague menos",
   body:"Si nos envía sus facturas y datos del 25 al 30 de cada mes, su declaración mensual le cuesta menos.",prices:[["Declaración con recepción anticipada","Bs 50",1]]},
@@ -1304,6 +1331,8 @@ contax:[
  {id:"c-mockphone",name:"Mockup celular",size:"1080 × 1350",build:st=>mockPhoneTpl("contax",st)},
  {id:"c-guia",name:"Guía paso a paso",size:"A4 · con capturas",build:st=>guideTpl("contax",st)},
  ...TPL_MAS("contax"),
+ {id:"c-av-calendario",name:"Aviso · Calendario del mes",size:"Estado · cada mes",sec:"whatsapp/estados",build:st=>calMesTpl(st,1080,1920)},
+ {id:"c-av-calendario-post",name:"Aviso · Calendario del mes (publicación)",size:"1080 × 1350 · cada mes",build:st=>calMesTpl(st,1080,1350)},
  ...AVISOS.map(c=>({id:c.id,name:"Aviso · "+c.name,size:"Estado · cada mes",sec:"whatsapp/estados",build:st=>avisoTpl(st,c)}))
 ]};
 

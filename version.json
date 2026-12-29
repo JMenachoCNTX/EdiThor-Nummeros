@@ -1,7 +1,12 @@
 {
- "v": 64,
+ "v": 65,
  "fecha": "2026-12-29",
  "notas": [
+  {
+   "v": 65,
+   "fecha": "2026-12-29",
+   "texto": "Calendario del mes de CONTAX: todas las fechas de recepción y cobro en una pieza (estado y publicación)"
+  },
   {
    "v": 64,
    "fecha": "2026-12-29",

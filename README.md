@@ -159,4 +159,5 @@ Colecciones de Firestore: `designs` (diseños), `images` (imágenes en partes), 
 
 ## Avisos del mes (CONTAX)
 
+- «Aviso · Calendario del mes» (estado y publicación 4:5): todas las fechas del mes en una sola pieza.
 - Plantillas de estado de WhatsApp genéricas (sin mes ni año) para usar todos los meses, en claro y oscuro: Recepción anticipada (25 al 30 · Bs 50), Último día RCV (09 · multa 100 UFV), Recepción extendida (1 al 5 · Bs 60), Fin de recepción (05), Suscripción de facturación (00:00 del último día · Bs 20) y Suscripción de declaraciones (Bs 30 sin movimiento · Bs 60 con movimiento · Bs 50 anticipada). Están en Plantillas de CONTAX como «Aviso · …» y se guardan en WhatsApp → Estados.
