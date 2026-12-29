@@ -1,7 +1,12 @@
 {
- "v": 63,
- "fecha": "2026-12-25",
+ "v": 64,
+ "fecha": "2026-12-29",
  "notas": [
+  {
+   "v": 64,
+   "fecha": "2026-12-29",
+   "texto": "Avisos del mes de CONTAX: 6 estados genéricos (recepción anticipada, RCV 09, recepción extendida, fin de recepción, suscripciones de facturación y declaraciones)"
+  },
   {
    "v": 63,
    "fecha": "2026-12-25",

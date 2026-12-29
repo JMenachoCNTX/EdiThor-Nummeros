@@ -156,3 +156,7 @@ Colecciones de Firestore: `designs` (diseños), `images` (imágenes en partes), 
 
 - «Nuevo diseño» (Inicio, Diseños y arriba en Plantillas) siempre crea un diseño nuevo en blanco y pregunta el tamaño (y fondo claro u oscuro). Se guarda solo en el apartado de ese tamaño (o en el apartado donde estás en Diseños). También se puede elegir «Mejor usar una plantilla».
 - «Duplicar» un diseño con varios tamaños copia solo el tamaño elegido en la tarjeta; los otros tamaños se agregan después con «+ Agregar otro tamaño».
+
+## Avisos del mes (CONTAX)
+
+- Plantillas de estado de WhatsApp genéricas (sin mes ni año) para usar todos los meses, en claro y oscuro: Recepción anticipada (25 al 30 · Bs 50), Último día RCV (09 · multa 100 UFV), Recepción extendida (1 al 5 · Bs 60), Fin de recepción (05), Suscripción de facturación (00:00 del último día · Bs 20) y Suscripción de declaraciones (Bs 30 sin movimiento · Bs 60 con movimiento · Bs 50 anticipada). Están en Plantillas de CONTAX como «Aviso · …» y se guardan en WhatsApp → Estados.
